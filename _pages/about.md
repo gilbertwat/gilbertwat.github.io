@@ -3,7 +3,7 @@ layout: single
 title: About Gilbert Wat
 permalink: /about/
 author_profile: true
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-08
 ---
 
 Now I build AI solutions at [Nous](https://www.nous.life).
