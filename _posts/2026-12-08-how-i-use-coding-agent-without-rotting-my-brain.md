@@ -1,16 +1,14 @@
 ---
-title: "Coding With Agents Is a Pseudo-Delegation"
-subtitle: "Coding agents are neither a new layer of abstraction nor a form of delegation — and a suggestion on how a technologist should use them"
+title: "How I use coding agent without rotting my brain"
+subtitle: "From a theoretical perspective and some practical suggestions"
 tags:
 - "building"
 - "agentic-software-development"
 - "developer workflow"
 - "delegation"
-permalink: "coding-with-agents-is-a-pseudo-delegation/"
+permalink: "how-i-use-coding-agent-without-rotting-my-brain/"
 excerpt: "LLM coding agents are not a new layer of abstraction and not a form of delegation. They are a pseudo-delegation: a better search engine, auto-complete engine, and vulnerability finder — and overusing them costs us skill, responsibility, and craft."
 ---
-
-*and a suggestion on how should a technologist use it*
 
 *Acknowledgement: This article is assisted by AI on grammatical mistakes and reference researching.*
 
@@ -20,7 +18,7 @@ A right mental model on LLM assistance in building software is crucial for us to
 
 I am convinced that LLM or coding agents, no matter how sophisticated it is, is no more than a pseudo-delegation from the engineers using it, contradicting to the AI enthusiasts' claim on "LLM is a new layer of abstraction, just like assembly code to machine code or C to assembly code." [Andrej Karpathy the co-founder of OpenAI said so as early as mid-2023](https://x.com/karpathy/status/1674873002314563584). Let's first validate the claim from a theoretical point of view and experiences after 3 years of practical application.
 
-![Andrej Karpathy on X, mid-2023: "LLMs created a whole new layer of abstraction and profession."](/assets/images/2026-12-08-coding-with-agents-is-a-pseudo-delegation/karpathy-tweet-llms-are-a-new-layer-of-abstraction.png)
+![Andrej Karpathy on X, mid-2023: "LLMs created a whole new layer of abstraction and profession."](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/karpathy-tweet-llms-are-a-new-layer-of-abstraction.png)
 
 # What is a proper layer of abstraction?
 
@@ -50,7 +48,7 @@ Both code conciseness and module boundary are critical to build a robust and sec
 
 A more optimistic view of the capabilities of AI might look like this, "Maybe the probability of speeding up the implementation correctly may be good enough for most of the time, and this speed up will be shown if I run enough iterations of SDLC. And I can also refactor all the technical debt with AI in a fraction of time." But this view discounted 3 key factors in increasing severity of loss in 3 aspects: fluctuation in the quality of generation, token cost and the human ability as a fallback. They are betting on the J-curve of productivity shown in below:
 
-![The J-curve describing the AI productivity paradox: stakeholders expect an immediate jump in productivity, what usually happens first is a dip](/assets/images/2026-12-08-coding-with-agents-is-a-pseudo-delegation/ai-productivity-paradox-j-curve.png)
+![The J-curve describing the AI productivity paradox: stakeholders expect an immediate jump in productivity, what usually happens first is a dip](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/ai-productivity-paradox-j-curve.png)
 
 There is multiple experience in these 3 years we can observed that the quality of model generation, given the same prompt and harness, fluctuate not only across model, but even within models. A [simple](https://x.com/chetaslua/status/2117169796290916732) [search](https://www.reddit.com/r/ClaudeCode/comments/1xqti7s/the_model_either_got_nerfed_or_i_have_another/) of degradation of quality of generation across social medias in the timeline will reveal people are complaining about "intelligence degradation" or "sudden nerf of llm model". If we use the analogy from Sam Altman on intelligence as utility in the likes of water and electricity, this doesn't cut it for no one will expect a sudden drop of services on utility. 
 
@@ -58,7 +56,7 @@ To make things worse, the token cost now is [heavily subsidized](https://www.upb
 
 When you don't exercise a certain skill, the deterioration of the said skill is certain. In a [research](https://journals.sagepub.com/doi/10.1177/10648046241236519), critical cognitive and occupational skills focus on accuracy decayed the fastest in a mere 6 months. This is exactly countering what the AI maximalists, and even myself 3 years ago, propose in the era of AI, only judgement and taste matters - how can a technologist develop all the taste and judgement without making mistake and going through the "hardship" of building the wrong things wrongly? In the other professionals such as [surgeons](https://substack.com/@michaelmeneghini/note/c-370740213?utm_source=notes-share-action&r=iqxi6), tools are tools to be used and it won't make the professional unable to perform their tasks. Also don't take my words, take [Donald Knuth's take on how he use Claude](https://news.ycombinator.com/item?id=50755200).
 
-![Figure 1. Skill decay prediction graph: the share of workers performing a task correctly falls steadily with weeks without practice](/assets/images/2026-12-08-coding-with-agents-is-a-pseudo-delegation/skill-decay-without-practice.png)
+![Figure 1. Skill decay prediction graph: the share of workers performing a task correctly falls steadily with weeks without practice](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/skill-decay-without-practice.png)
 
 Of course this can be "solved" by human augmentation, which touches the topic of transhumanism and the Pope - a person who is leading one of the oldest organizations in the world, addresses [how bad this idea would be for us in his 44,000 word letter](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html).
 
@@ -68,7 +66,7 @@ So far I hope we established that LLM is not a new layer of abstraction. Then wh
 
 Instead it isn't.
 
-![The AI code maintainability triangle: senior dev oversight, AI guardrails, and junior dev growth all pushing down maintainability](/assets/images/2026-12-08-coding-with-agents-is-a-pseudo-delegation/ai-code-maintainability-triangle.png)
+![The AI code maintainability triangle: senior dev oversight, AI guardrails, and junior dev growth all pushing down maintainability](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/ai-code-maintainability-triangle.png)
 
 From a growth perspective, the juniors you delegate to will grow to meet your standard and potentially overtake you. They can be held responsible given enough time and investment from both you and the juniors. And by this you can also learn more from the journey about an important skill - the skill of leading with technical excellence. Juniors also will develop a new ways of looking at the system and potentially improve your system in a novel way, but in a directionally correct way compare with AI - coding agent with the best models with the best harnesses is always asking trivial or unimportant questions randomly. 
 
@@ -81,7 +79,7 @@ In a small conclusion for this session, 3 benefits of the humanity will emerge f
 # AI sounds useless, Or is it?
 
 I hope you are convinced that your coding agent is not a new layer of abstraction, and it is not a form of full delegation. It nevertheless a new and powerful tool: It is a auto-complete engine with a larger scope; a search engine with a capabilities to present the result in a easy to digest formats; a mix and match engine to mix and match the information it has access to and apply them in your context. With such classification, I think it is easy for software engineers who care his craft to harness the coding agent on the right things. Here are some of my suggestions:
-![Where a coding agent genuinely helps: preparing documentation, hardening security, writing test cases, auto-completing well-defined tasks, prototyping, and combining information from sources, all around a human implementing the core](/assets/images/2026-12-08-coding-with-agents-is-a-pseudo-delegation/where-coding-agents-help.png)
+![Where a coding agent genuinely helps: preparing documentation, hardening security, writing test cases, auto-completing well-defined tasks, prototyping, and combining information from sources, all around a human implementing the core](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/where-coding-agents-help.png)
 
 ## Writing documentation 
 I don't think any developers like to type them out. From my experience the LLM excels in helping us to generate readable functional documentation with enough guardrails on section separation and scoping. For other more tailored and educational content, you might want to use the generated documentation as a source and tailor for the target audience instead of directly publish it to them. [People are tired of reading AI slop](https://x.com/zhizdev/status/2119874095269707977).
