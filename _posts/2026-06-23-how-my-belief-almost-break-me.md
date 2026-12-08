@@ -2,7 +2,7 @@
 title: "How My Motto Almost Broke Me"
 tags:
 - being
-excerpt: "A vulnerable reflection on how the pursuit of continuous 1% daily self-improvement became a source of fear and stagnation, and how fatherhood helped rebuild a healthier foundation."
+excerpt: "How the pursuit of continuous 1% daily self-improvement became a source of fear and how fatherhood helped rebuild a healthier foundation."
 ---
 
 "1% improvement every day is 37.7x better in a year." I have held this belief for my entire career so far and it almost destroyed me.

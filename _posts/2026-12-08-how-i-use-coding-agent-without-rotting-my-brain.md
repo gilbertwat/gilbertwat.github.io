@@ -7,7 +7,7 @@ tags:
 - "developer workflow"
 - "delegation"
 permalink: "how-i-use-coding-agent-without-rotting-my-brain/"
-excerpt: "LLM coding agents are not a new layer of abstraction and not a form of delegation. They are a pseudo-delegation: a better search engine, auto-complete engine, and vulnerability finder — and overusing them costs us skill, responsibility, and craft."
+excerpt: "Overusing LLM in your software engineering costs us the skills, the accountability and the stamina."
 ---
 
 *Acknowledgement: This article is assisted by AI on grammatical mistakes and reference researching.*
@@ -26,12 +26,12 @@ A software engineer core job is to maintain a proper layer of abstraction in the
 
 One might argue this definition is outdated in the era of AI. Other than an abstraction must be deterministic, A right level of abstraction should meet certain criteria:
 
-1) It is as easy to navigate as the developer 
+1) It is as easy to navigate as the developer
 2) It is easy to understand by the clarity of the module boundary
 3) data flow is as simple as possible
 4) It should strike a balance between composable and specificity
 
-A right level of abstraction is a critical of a clear and simple solution. A clear and simple solution is also reliable and secure as a software engineer can understand exactly how the solution works easily. This attribute give confidence to a software engineer when they modify the system, either because we need to shoot bugs or add new features, LLM assisted or not. 
+A right level of abstraction is a critical of a clear and simple solution. A clear and simple solution is also reliable and secure as a software engineer can understand exactly how the solution works easily. This attribute give confidence to a software engineer when they modify the system, either because we need to shoot bugs or add new features, LLM assisted or not.
 ## AI doesn't meet the requirement
 
 The problem is the AI harness, specs and tests from the LLM doesn't provide all of the above characteristics. LLM generated code is random in nature. After the generation is reinforce trained by your current codebase and the common enterprise implementation patterns in the world, the output is almost always an over-engineered solution. Or the output is implemented with an optimization of the wrong aspect. The resultant lines of codes include subtle deviance of behaviors in the most unexpected place in a sea of code as my examples in below.
@@ -40,9 +40,9 @@ For example, I am creating a job to call LLM once for a summary of a file for it
 
 Also another instance is that there is a critical if-statement in the chat session that determine the type of conversation we are in. I only discover it is plainly wrong after a few iterations with the users on this critical if-statement as it is buried in the code bloat I allow to be created.
 
-Moving up a level from the code to the module, the module boundary "choices" from the LLM always require a human to approve or improve the quality. The boundary of the modules serves as a "part" of the systems with a clear responsibility in the system running them. If it is badly designed, 2 situations will happen: either the system is too convoluted to understand or the system responsibilities spreads across too many files. 
+Moving up a level from the code to the module, the module boundary "choices" from the LLM always require a human to approve or improve the quality. The boundary of the modules serves as a "part" of the systems with a clear responsibility in the system running them. If it is badly designed, 2 situations will happen: either the system is too convoluted to understand or the system responsibilities spreads across too many files.
 
-Both code conciseness and module boundary are critical to build a robust and secure system, and the LLM generation can only meet those desirable outcome by chance, no matter how many skills, harness, specs and test you are surrounding it with. And the effort to surround it grows as the scope of generation is getter bigger. Then there is a paradox: as you spend more time increase the chance of the AI to output the correct outcome by adding harnesses after harnesses, the time may, by chance, requires more time and effort than writing your own. 
+Both code conciseness and module boundary are critical to build a robust and secure system, and the LLM generation can only meet those desirable outcome by chance, no matter how many skills, harness, specs and test you are surrounding it with. And the effort to surround it grows as the scope of generation is getter bigger. Then there is a paradox: as you spend more time increase the chance of the AI to output the correct outcome by adding harnesses after harnesses, the time may, by chance, requires more time and effort than writing your own.
 
 ## I underestimate AI, or am I?
 
@@ -50,7 +50,7 @@ A more optimistic view of the capabilities of AI might look like this, "Maybe th
 
 ![The J-curve describing the AI productivity paradox: stakeholders expect an immediate jump in productivity, what usually happens first is a dip](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/ai-productivity-paradox-j-curve.png)
 
-There is multiple experience in these 3 years we can observed that the quality of model generation, given the same prompt and harness, fluctuate not only across model, but even within models. A [simple](https://x.com/chetaslua/status/2117169796290916732) [search](https://www.reddit.com/r/ClaudeCode/comments/1xqti7s/the_model_either_got_nerfed_or_i_have_another/) of degradation of quality of generation across social medias in the timeline will reveal people are complaining about "intelligence degradation" or "sudden nerf of llm model". If we use the analogy from Sam Altman on intelligence as utility in the likes of water and electricity, this doesn't cut it for no one will expect a sudden drop of services on utility. 
+There is multiple experience in these 3 years we can observed that the quality of model generation, given the same prompt and harness, fluctuate not only across model, but even within models. A [simple](https://x.com/chetaslua/status/2117169796290916732) [search](https://www.reddit.com/r/ClaudeCode/comments/1xqti7s/the_model_either_got_nerfed_or_i_have_another/) of degradation of quality of generation across social medias in the timeline will reveal people are complaining about "intelligence degradation" or "sudden nerf of llm model". If we use the analogy from Sam Altman on intelligence as utility in the likes of water and electricity, this doesn't cut it for no one will expect a sudden drop of services on utility.
 
 To make things worse, the token cost now is [heavily subsidized](https://www.upbound.io/blog/anthropic-is-subsidizing-our-ai-coding-at-13x.-how-long-will-it-last) by the previously free cash flow of the hyperscalers, as shown in [all financial news and their own financial reports](https://www.jpmorgan.com/insights/global-research/artificial-intelligence/ai-capex). What if the token cost is 4-5x from now? The cost of the token will be a limiting factor on making sure we are using the LLM sanely. Of course in the history of software, the cost of compute is always going downwards based on the Moore's law, and I can foresee the scope of AI assistance should be expanded accordingly. But this will hit another limiting walls - the human limitation.
 
@@ -68,9 +68,9 @@ Instead it isn't.
 
 ![The AI code maintainability triangle: senior dev oversight, AI guardrails, and junior dev growth all pushing down maintainability](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/ai-code-maintainability-triangle.png)
 
-From a growth perspective, the juniors you delegate to will grow to meet your standard and potentially overtake you. They can be held responsible given enough time and investment from both you and the juniors. And by this you can also learn more from the journey about an important skill - the skill of leading with technical excellence. Juniors also will develop a new ways of looking at the system and potentially improve your system in a novel way, but in a directionally correct way compare with AI - coding agent with the best models with the best harnesses is always asking trivial or unimportant questions randomly. 
+From a growth perspective, the juniors you delegate to will grow to meet your standard and potentially overtake you. They can be held responsible given enough time and investment from both you and the juniors. And by this you can also learn more from the journey about an important skill - the skill of leading with technical excellence. Juniors also will develop a new ways of looking at the system and potentially improve your system in a novel way, but in a directionally correct way compare with AI - coding agent with the best models with the best harnesses is always asking trivial or unimportant questions randomly.
 
-Taking a step backward assume we don't care about the younger generation, the cognitive loads of the senior is proven to hit the human limit, as I described in my previous article. Of course if I am a salaried software developer under the pressure of ship faster and tokenmaxing from the management, I foresee the speed may go further up as I - AKA [the meat proxy](https://meatproxy.me) behind is clicking "Yes" and go for default for all coding agent prompts for decision. 
+Taking a step backward assume we don't care about the younger generation, the cognitive loads of the senior is proven to hit the human limit, as I described in my previous article. Of course if I am a salaried software developer under the pressure of ship faster and tokenmaxing from the management, I foresee the speed may go further up as I - AKA [the meat proxy](https://meatproxy.me) behind is clicking "Yes" and go for default for all coding agent prompts for decision.
 
 To further take a step backward and care less about the well-being of senior engineers, we loss the fitness of our solution to a particular context. An example is creating a task system for the chat session in my product. From the first glance, todo list sound like a textbook system for beginners, but as I design, I discover the task system in my product has no concept of ending a task, and I implement accordingly with a simpler task system.
 
@@ -81,7 +81,7 @@ In a small conclusion for this session, 3 benefits of the humanity will emerge f
 I hope you are convinced that your coding agent is not a new layer of abstraction, and it is not a form of full delegation. It nevertheless a new and powerful tool: It is a auto-complete engine with a larger scope; a search engine with a capabilities to present the result in a easy to digest formats; a mix and match engine to mix and match the information it has access to and apply them in your context. With such classification, I think it is easy for software engineers who care his craft to harness the coding agent on the right things. Here are some of my suggestions:
 ![Where a coding agent genuinely helps: preparing documentation, hardening security, writing test cases, auto-completing well-defined tasks, prototyping, and combining information from sources, all around a human implementing the core](/assets/images/2026-12-08-how-i-use-coding-agent-without-rotting-my-brain/where-coding-agents-help.png)
 
-## Writing documentation 
+## Writing documentation
 I don't think any developers like to type them out. From my experience the LLM excels in helping us to generate readable functional documentation with enough guardrails on section separation and scoping. For other more tailored and educational content, you might want to use the generated documentation as a source and tailor for the target audience instead of directly publish it to them. [People are tired of reading AI slop](https://x.com/zhizdev/status/2119874095269707977).
 
 ## Document searching and application in context
