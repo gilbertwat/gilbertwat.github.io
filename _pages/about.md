@@ -6,7 +6,7 @@ author_profile: true
 last_modified_at: 2026-09-11
 ---
 
-Now I build AI solutions for purposeful organizations in [Nous](https://www.nous.life).
+Now I build AI solutions at [Nous](https://www.nous.life).
 
 Previously I worked as a technologist across 3 continents for companies across different size and industries, particularly in payment, logistics and education. I led teams, design solutions and build products.
 
