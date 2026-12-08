@@ -106,8 +106,8 @@ analytics:
 author:
   name             : "Gilbert Wat"
   avatar           : "/assets/images/profile-pic.webp" # 240x240 WebP derivative (~7KB); high-res master kept at /assets/images/profile-pic-master.jpeg
-  bio              : "Building product with purpose and helping people to do so."
-  location         : "Anywhere in the world"
+  bio              : "Building purposeful product and helping people to do so."
+  location         : "Anywhere"
   email            :
   links:
     - label: "Email"
