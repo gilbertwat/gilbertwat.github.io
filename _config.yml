@@ -105,7 +105,7 @@ analytics:
 # Site Author
 author:
   name             : "Gilbert Wat"
-  avatar           : "/assets/images/profile-pic.webp" # 240x240 WebP derivative (~7KB); high-res master kept at /assets/images/profile-pic-master.jpeg
+  avatar           : "/assets/images/profile-pic.webp" # 240x240 WebP derivative (~5KB); high-res master kept at /assets/images/profile-pic-master.jpeg
   bio              : "Building purposeful product and helping people to do so."
   location         : "Anywhere"
   email            :
